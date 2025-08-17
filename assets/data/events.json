@@ -1,0 +1,75 @@
+[
+    {
+      "id": "e-101",
+      "title": "Design Systems at Scale",
+      "startAt": "2025-08-14T10:00:00.000Z",
+      "endAt": "2025-08-14T11:00:00.000Z",
+      "venueName": "Hall A",
+      "latitude": 37.7858,
+      "longitude": -122.4010,
+      "description": "Principles and best practices for scaling design systems.",
+      "imageUrl": "https://picsum.photos/seed/e101/800/500",
+      "updatedAt": "2025-08-10T09:20:00.000Z"
+    },
+    {
+      "id": "e-102",
+      "title": "React Native Advanced Workshop",
+      "startAt": "2025-08-15T14:00:00.000Z",
+      "endAt": "2025-08-15T16:00:00.000Z",
+      "venueName": "Workshop Room 2",
+      "latitude": 37.7865,
+      "longitude": -122.3998,
+      "description": "Hands-on deep dive into performance optimization for React Native.",
+      "imageUrl": "https://picsum.photos/seed/e102/800/500",
+      "updatedAt": "2025-08-09T08:00:00.000Z"
+    },
+    {
+      "id": "e-103",
+      "title": "AI in Product Design",
+      "startAt": "2025-08-16T09:30:00.000Z",
+      "endAt": "2025-08-16T10:30:00.000Z",
+      "venueName": "Hall B",
+      "latitude": 37.7842,
+      "longitude": -122.4035,
+      "description": "Exploring how AI tools can improve product design workflows.",
+      "imageUrl": "https://picsum.photos/seed/e103/800/500",
+      "updatedAt": "2025-08-08T10:15:00.000Z"
+    },
+    {
+      "id": "e-104",
+      "title": "Scaling Backend Systems",
+      "startAt": "2025-08-16T11:00:00.000Z",
+      "endAt": "2025-08-16T12:30:00.000Z",
+      "venueName": "Hall C",
+      "latitude": 37.7850,
+      "longitude": -122.4001,
+      "description": "Techniques and patterns for scaling backend infrastructure.",
+      "imageUrl": "https://picsum.photos/seed/e104/800/500",
+      "updatedAt": "2025-08-09T09:00:00.000Z"
+    },
+    {
+      "id": "e-105",
+      "title": "Mobile UX Trends 2025",
+      "startAt": "2025-08-17T13:00:00.000Z",
+      "endAt": "2025-08-17T14:00:00.000Z",
+      "venueName": "Hall D",
+      "latitude": 37.7830,
+      "longitude": -122.4020,
+      "description": "Latest trends and case studies in mobile user experience.",
+      "imageUrl": "https://picsum.photos/seed/e105/800/500",
+      "updatedAt": "2025-08-07T07:30:00.000Z"
+    },
+    {
+      "id": "e-106",
+      "title": "Future of Web Development",
+      "startAt": "2025-08-18T15:00:00.000Z",
+      "endAt": "2025-08-18T16:30:00.000Z",
+      "venueName": "Main Auditorium",
+      "latitude": 37.7820,
+      "longitude": -122.4015,
+      "description": "Panel discussion on the future trends in web technologies.",
+      "imageUrl": "https://picsum.photos/seed/e106/800/500",
+      "updatedAt": "2025-08-06T06:45:00.000Z"
+    }
+  ]
+  

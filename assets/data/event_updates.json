@@ -1,0 +1,39 @@
+[
+    {
+      "id": "e-101",
+      "title": "Design Systems at Scale (Updated)",
+      "startAt": "2025-08-14T10:00:00.000Z",
+      "endAt": "2025-08-14T11:00:00.000Z",
+      "venueName": "Hall A",
+      "latitude": 37.7858,
+      "longitude": -122.4010,
+      "description": "Updated talk with new case studies on scaling design systems.",
+      "imageUrl": "https://picsum.photos/seed/e101u/800/500",
+      "updatedAt": "2025-08-12T10:00:00.000Z"
+    },
+    {
+      "id": "e-103",
+      "title": "AI in Product Design",
+      "startAt": "2025-08-16T09:30:00.000Z",
+      "endAt": "2025-08-16T11:00:00.000Z",
+      "venueName": "Hall B",
+      "latitude": 37.7842,
+      "longitude": -122.4035,
+      "description": "Extended session exploring how AI tools improve workflows.",
+      "imageUrl": "https://picsum.photos/seed/e103u/800/500",
+      "updatedAt": "2025-08-11T09:00:00.000Z"
+    },
+    {
+      "id": "e-105",
+      "title": "Mobile UX Trends 2025",
+      "startAt": "2025-08-17T13:30:00.000Z",
+      "endAt": "2025-08-17T14:30:00.000Z",
+      "venueName": "Hall D",
+      "latitude": 37.7830,
+      "longitude": -122.4020,
+      "description": "Updated session with new insights from recent studies.",
+      "imageUrl": "https://picsum.photos/seed/e105u/800/500",
+      "updatedAt": "2025-08-12T08:30:00.000Z"
+    }
+  ]
+  

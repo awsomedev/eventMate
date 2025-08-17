@@ -1,33 +1,27 @@
-import FontAwesome from '@expo/vector-icons/FontAwesome';
-import { DarkTheme, DefaultTheme, ThemeProvider } from '@react-navigation/native';
-import { useFonts } from 'expo-font';
-import { Stack } from 'expo-router';
-import * as SplashScreen from 'expo-splash-screen';
-import { useEffect } from 'react';
-import 'react-native-reanimated';
+import "react-native-gesture-handler";
+import FontAwesome from "@expo/vector-icons/FontAwesome";
+import { useFonts } from "expo-font";
+import { Stack, useLocalSearchParams } from "expo-router";
+import * as SplashScreen from "expo-splash-screen";
+import { useEffect } from "react";
+import "react-native-reanimated";
 
-import { useColorScheme } from '@/components/useColorScheme';
+import { useColorScheme } from "react-native";
+import { TamaguiProvider } from "tamagui";
+import tamaguiConfig from "../tamagui.config";
+import { GestureHandlerRootView } from "react-native-gesture-handler";
+import { initNotifications } from "@/src/utils/notifications";
+import DeeplinkManager from "@/src/utils/deeplink";
 
-export {
-  // Catch any errors thrown by the Layout component.
-  ErrorBoundary,
-} from 'expo-router';
+export { ErrorBoundary } from "expo-router";
 
-export const unstable_settings = {
-  // Ensure that reloading on `/modal` keeps a back button present.
-  initialRouteName: '(tabs)',
-};
-
-// Prevent the splash screen from auto-hiding before asset loading is complete.
 SplashScreen.preventAutoHideAsync();
 
 export default function RootLayout() {
   const [loaded, error] = useFonts({
-    SpaceMono: require('../assets/fonts/SpaceMono-Regular.ttf'),
     ...FontAwesome.font,
   });
 
-  // Expo Router uses Error Boundaries to catch errors in the navigation tree.
   useEffect(() => {
     if (error) throw error;
   }, [error]);
@@ -37,6 +31,15 @@ export default function RootLayout() {
       SplashScreen.hideAsync();
     }
   }, [loaded]);
+
+  const { screen, id, file } = useLocalSearchParams();
+
+  useEffect(() => {
+    console.log({ screen, id, file });
+    initNotifications();
+  }, []);
+
+  // Deep linking handled via app/+native-intent.tsx
 
   if (!loaded) {
     return null;
@@ -49,11 +52,23 @@ function RootLayoutNav() {
   const colorScheme = useColorScheme();
 
   return (
-    <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <Stack>
-        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-        <Stack.Screen name="modal" options={{ presentation: 'modal' }} />
-      </Stack>
-    </ThemeProvider>
+    <TamaguiProvider
+      config={tamaguiConfig}
+      defaultTheme={(colorScheme ?? "light") as any}
+    >
+      <GestureHandlerRootView style={{ flex: 1 }}>
+        <Stack initialRouteName="(tabs)">
+          <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+          <Stack.Screen
+            name="(event)/[id]"
+            options={{
+              title: "Event Details",
+              headerBackButtonDisplayMode: "minimal",
+              headerTintColor: "#121417",
+            }}
+          />
+        </Stack>
+      </GestureHandlerRootView>
+    </TamaguiProvider>
   );
 }
